@@ -1,4 +1,4 @@
-# Go / No-Go
+# AI-Agent — Go / No-Go
 
 **Tata Play Smart TV (LIT)** — release readiness from Workbench / Jira: grouped by platform and area, with configurable **GO** or **NO-GO** rules.
 
@@ -9,14 +9,11 @@
 | [ACCESS_REQUIRED.md](ACCESS_REQUIRED.md) | VPN, token, exports |
 | [DEMO_SCRIPT.md](DEMO_SCRIPT.md) | PM demo walkthrough |
 
-**Location in repo:** [`Go-No-Go/`](Go-No-Go/)
-
 ---
 
 ## Quick start (no VPN)
 
 ```powershell
-cd Go-No-Go
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
