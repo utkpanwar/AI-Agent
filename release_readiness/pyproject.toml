@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-tv-release-readiness"
+version = "0.1.0"
+description = "Agentic release readiness and regression summarizer for Smart TV platforms"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "crewai>=0.86.0,<1.0",
+  "crewai-tools>=0.17.0,<1.0",
+  "pydantic>=2.0,<3",
+  "pydantic-settings>=2.0,<3",
+  "requests>=2.31,<3",
+  "python-dotenv>=1.0,<2",
+  "PyGithub>=2.1,<3",
+  "rich>=13.0,<14",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<9", "pytest-cov>=4.0,<6"]
+
+[project.scripts]
+release-readiness = "release_readiness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

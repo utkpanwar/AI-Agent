@@ -1,0 +1,26 @@
+[
+  {
+    "sha": "a91f3c2e1b4d",
+    "message": "fix(STV-4702): reset session token on concurrency swap (#8842)",
+    "author": "dev-jain",
+    "date_iso": "2026-12-14T09:22:00+00:00",
+    "issue_keys": ["STV-4702"],
+    "url": "https://github.com/example/smart-tv-client/commit/a91f3c2e1b4d"
+  },
+  {
+    "sha": "b02e44aa9f01",
+    "message": "STV-4799 Tizen EPG timezone offset patch",
+    "author": "dev-kim",
+    "date_iso": "2026-12-13T16:05:00+00:00",
+    "issue_keys": ["STV-4799"],
+    "url": "https://github.com/example/smart-tv-client/commit/b02e44aa9f01"
+  },
+  {
+    "sha": "c13ff9012abc",
+    "message": "chore: bump webOS SDK bundle",
+    "author": "dev-lee",
+    "date_iso": "2026-12-12T11:40:00+00:00",
+    "issue_keys": [],
+    "url": "https://github.com/example/smart-tv-client/commit/c13ff9012abc"
+  }
+]
