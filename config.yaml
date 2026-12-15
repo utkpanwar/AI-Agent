@@ -1,0 +1,112 @@
+release:
+  product_name: "Tata Play Smart TV (LIT)"
+  name: "LIT 2.0 LS Stage"
+  # export = all rows in file | label = release_label | fix_version | jql (live API)
+  scope_mode: label
+  release_label: "LIT2.0_LS_Stage"
+  fix_version: ""
+  jql: 'status != Closed AND labels = LIT2.0_LS_Stage ORDER BY priority DESC, updated DESC'
+  dashboard_url: "https://workbench.tataplay.com/issues/?jql=status%20!%3D%20%20Closed%20AND%20labels%20%3D%20LIT2.0_LS_Stage"
+
+jira:
+  base_url: "https://workbench.tataplay.com"
+  project_key: "LRT"
+  api_version: 2
+  open_statuses:
+    - "To be Picked"
+    - "Dev - In Progress"
+    - "Dev Completed"
+    - "Grooming Required"
+    - Open
+    - "In Progress"
+    - Reopened
+    - "To Do"
+  done_statuses:
+    - Closed
+    - Done
+    - Cancelled
+    - Resolved
+  awaiting_qa_statuses:
+    - "Ready for QA"
+    - "QA In Progress"
+    - Fixed
+
+csv_columns:
+  issue_key: ["Issue key", "Key"]
+  summary: ["Summary"]
+  status: ["Status"]
+  priority: ["Priority"]
+  fix_versions: ["Fix Version", "Fix Versions"]
+  labels: ["Labels"]
+  components: ["Component/s", "Components"]
+  description: ["Description"]
+
+platforms:
+  - id: lg_samsung
+    display_name: "LG / Samsung (HTML TV)"
+    match_summary: ["lg", "samsung", "html tv", "large screen"]
+  - id: cms
+    display_name: "LIT CMS"
+    match_summary: ["cms", "sitemap", "seo"]
+  - id: android_tv
+    display_name: "Android TV"
+    match_labels: ["android-tv", "androidtv", "android_tv"]
+    match_summary: ["android"]
+
+functional_areas:
+  - id: concurrency
+    display_name: "Concurrency"
+    match_summary: ["concurrency"]
+    match_labels: ["concurrency"]
+  - id: login_otp
+    display_name: "Login / Token"
+    match_summary: ["token", "login", "migration"]
+  - id: live_playback
+    display_name: "Playback / SDK"
+    match_summary: ["mediamelon", "hotstar", "restart", "playback", "herobanner"]
+  - id: analytics
+    display_name: "Analytics (Mixpanel / AppsFlyer)"
+    match_summary: ["mixpanel", "appsflyer", "appsflyr"]
+  - id: subscription
+    display_name: "Subscription"
+    match_summary: ["subscription", "offering"]
+  - id: integration
+    display_name: "Integration / CMS"
+    match_summary: ["integration", "cms", "seo", "verbiage", "section source"]
+
+priority_map:
+  highest: P1
+  high: P2
+  medium: P3
+  low: P4
+  blocker: P1
+  critical: P1
+  major: P2
+  minor: P3
+  trivial: P4
+
+go_no_go:
+  policy_description: >-
+    NO-GO when priority is Blocker or Critical AND status is Dev Completed,
+    In QA, RFQA (Ready for QA), In Dev, or Reopened
+  no_go_priorities:
+    - Blocker
+    - Critical
+  no_go_statuses:
+    - "Dev Completed"
+    - "In QA"
+    - "QA In Progress"
+    - RFQA
+    - "Ready for QA"
+    - "In Dev"
+    - "Dev - In Progress"
+    - Reopened
+    - "Re-opened"
+
+verification_gap:
+  jira_key_pattern: "LRT-\\d+"
+  flag_statuses:
+    - "Dev Completed"
+    - "Dev - In Progress"
+    - "To be Picked"
+    - Open

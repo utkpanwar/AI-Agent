@@ -1,0 +1,9 @@
+Issue key,Summary,Status,Priority,Fix Version,Labels,Component/s,Description
+SMART-1001,Live stream freezes after 10 minutes on Tizen,Open,Highest,,LIT2.0_LS_Stage tizen live-playback,Live Playback,Buffering after sustained playback
+SMART-1002,EPG grid empty after cold start,In Progress,High,,LIT2.0_LS_Stage android-tv epg,EPG,
+SMART-1003,OTP not received on login screen,Open,High,,LIT2.0_LS_Stage webos otp login,Login,Blocks new device pairing
+SMART-1004,Concurrency error shown when under device limit,Ready for QA,High,,LIT2.0_LS_Stage android-tv concurrency,Concurrency,Fix merged needs QA
+SMART-1005,Channel zap audio desync,Open,Medium,,LIT2.0_LS_Stage tizen live-playback,Live Playback,
+SMART-1006,Critical crash on app launch Tizen,Open,Highest,,LIT2.0_LS_Stage tizen release-blocker,Live Playback,Critical launch crash
+SMART-1007,Settings page typo,Open,Low,,LIT2.0_LS_Stage webos,Other,
+SMART-1008,Fixed parental pin bug,Closed,Medium,,LIT2.0_LS_Stage android-tv,Login,Already verified

@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+reports/*.md
+reports/*.xml
+reports/*.html
+!reports/.gitkeep
+data/release_bugs.csv
+data/workbench_release_bugs.csv
+data/workbench_release_bugs.xlsx
+data/AI_Go_No_GO.xlsx
+data/commits.txt
