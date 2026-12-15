@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from release_readiness.models import CommitMatch, JiraIssue
+from agent_gng.models import CommitMatch, JiraIssue
 
 _FIXTURE_DIR = Path(__file__).resolve().parents[2] / "fixtures"
 

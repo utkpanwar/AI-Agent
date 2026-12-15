@@ -2,19 +2,20 @@
 
 Company explorations in **agentic automation** for day-to-day engineering and release workflows.
 
-## Projects
+## Agents
 
-| Project | Description |
-| --- | --- |
-| [`release_readiness/`](./release_readiness/) | **Smart TV Release Readiness & Regression Summarizer** — Jira fix-version bugs, Git commit cross-check, Go/No-Go Markdown (Python + CrewAI). |
+| Agent | Path | Description |
+| --- | --- | --- |
+| **Agent-GNG** | [`Agent-GNG/`](./Agent-GNG/) | Smart TV **Go/No-Go** release readiness — Jira fix-version bugs, Git commit cross-check, executive Markdown (Python + CrewAI). |
 
-## Get started
-
-See the [release readiness README](./release_readiness/README.md) and [PM demo script](./release_readiness/DEMO.md).
+## Quick start (Agent-GNG demo)
 
 ```bash
-cd release_readiness
-python3 -m venv .venv && source .venv/bin/activate
+cd Agent-GNG
 pip install -e .
-release-readiness --demo --no-llm --print-report
+agent-gng --demo --no-llm --print-report
 ```
+
+- Product doc: [Agent-GNG/README.md](./Agent-GNG/README.md)  
+- PM walkthrough: [Agent-GNG/DEMO.md](./Agent-GNG/DEMO.md)  
+- Identity: [Agent-GNG/AGENT.md](./Agent-GNG/AGENT.md)

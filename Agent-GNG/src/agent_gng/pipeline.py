@@ -1,12 +1,12 @@
 from __future__ import annotations
 
-from release_readiness.config import Settings
-from release_readiness.crew_runner import enrich_with_crewai
-from release_readiness.decision import compute_go_no_go
-from release_readiness.demo_fixtures import load_demo_commits, load_demo_issues
-from release_readiness.evidence import build_evidence, fetch_live_evidence
-from release_readiness.models import ReportBundle
-from release_readiness.report_markdown import render_executive_markdown
+from agent_gng.config import Settings
+from agent_gng.crew_runner import enrich_with_crewai
+from agent_gng.decision import compute_go_no_go
+from agent_gng.demo_fixtures import load_demo_commits, load_demo_issues
+from agent_gng.evidence import build_evidence, fetch_live_evidence
+from agent_gng.models import ReportBundle
+from agent_gng.report_markdown import render_executive_markdown
 
 
 def run_pipeline(

@@ -1,5 +1,5 @@
-from release_readiness.config import Settings
-from release_readiness.pipeline import run_pipeline
+from agent_gng.config import Settings
+from agent_gng.pipeline import run_pipeline
 
 
 def test_demo_pipeline_no_llm_produces_no_go_with_blockers():

@@ -1,4 +1,4 @@
-from release_readiness.classify import extract_issue_keys, infer_functional_area, infer_platform
+from agent_gng.classify import extract_issue_keys, infer_functional_area, infer_platform
 
 
 def test_extract_issue_keys():

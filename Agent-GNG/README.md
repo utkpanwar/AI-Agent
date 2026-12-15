@@ -1,6 +1,6 @@
-# Smart TV Release Readiness & Regression Summarizer
+# Agent-GNG
 
-Agentic automation for PM release checkpoints across **Android TV**, **Samsung Tizen (`.wgt`)**, and **LG webOS**.
+**Agent-GNG** (Go/No-Go) — agentic automation for PM release checkpoints across **Android TV**, **Samsung Tizen (`.wgt`)**, and **LG webOS**.
 
 Before every fix version ship, the tool answers: **Are we good to go, and what are the open blockers?**
 
@@ -16,21 +16,21 @@ Before every fix version ship, the tool answers: **Are we good to go, and what a
 ## Quick start (PM demo — no credentials)
 
 ```bash
-cd release_readiness
+cd Agent-GNG
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
-release-readiness --demo --no-llm --print-report
+agent-gng --demo --no-llm --print-report
 ```
 
-Outputs land in `reports/release-readiness-2026.12.1.md`.
+Outputs land in `reports/agent-gng-2026.12.1.md`.
 
 ## Live Jira + GitHub
 
 Copy `.env.example` to `.env` and fill in credentials (never commit `.env`).
 
 ```bash
-release-readiness --fix-version 2026.12.1 --no-llm
+agent-gng --fix-version 2026.12.1 --no-llm
 ```
 
 | Variable | Purpose |
@@ -46,7 +46,7 @@ release-readiness --fix-version 2026.12.1 --no-llm
 
 Severity is read from `priority` and, when present, `customfield_10016` (common Atlassian severity field — rename in `jira_client.py` if your site differs).
 
-Platform and functional area are inferred from summary, labels, and components using rules in `src/release_readiness/classify.py`. Tune patterns there for your taxonomy.
+Platform and functional area are inferred from summary, labels, and components using rules in `src/agent_gng/classify.py`. Tune patterns there for your taxonomy.
 
 ## Architecture
 

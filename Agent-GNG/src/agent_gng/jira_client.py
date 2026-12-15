@@ -4,9 +4,9 @@ from typing import Any
 
 import requests
 
-from release_readiness.classify import infer_functional_area, infer_platform, normalize_severity
-from release_readiness.config import Settings
-from release_readiness.models import JiraIssue
+from agent_gng.classify import infer_functional_area, infer_platform, normalize_severity
+from agent_gng.config import Settings
+from agent_gng.models import JiraIssue
 
 
 class JiraClient:

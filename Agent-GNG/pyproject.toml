@@ -3,9 +3,9 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "smart-tv-release-readiness"
+name = "agent-gng"
 version = "0.1.0"
-description = "Agentic release readiness and regression summarizer for Smart TV platforms"
+description = "Agent-GNG: Smart TV Go/No-Go release readiness agent (Jira + Git + CrewAI)"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -23,7 +23,7 @@ dependencies = [
 dev = ["pytest>=8.0,<9", "pytest-cov>=4.0,<6"]
 
 [project.scripts]
-release-readiness = "release_readiness.cli:main"
+agent-gng = "agent_gng.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

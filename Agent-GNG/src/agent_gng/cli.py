@@ -8,14 +8,14 @@ from dotenv import load_dotenv
 from rich.console import Console
 from rich.panel import Panel
 
-from release_readiness.config import Settings
-from release_readiness.outputs import (
+from agent_gng.config import Settings
+from agent_gng.outputs import (
     load_slack_webhook_from_env,
     post_slack_webhook,
     write_json,
     write_markdown,
 )
-from release_readiness.pipeline import run_pipeline
+from agent_gng.pipeline import run_pipeline
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -37,8 +37,9 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     out_dir = Path(args.output_dir)
-    md_path = out_dir / f"release-readiness-{fix_version.replace('/', '-')}.md"
-    json_path = out_dir / f"release-readiness-{fix_version.replace('/', '-')}.json"
+    slug = fix_version.replace("/", "-")
+    md_path = out_dir / f"agent-gng-{slug}.md"
+    json_path = out_dir / f"agent-gng-{slug}.json"
     write_markdown(md_path, bundle.markdown)
     write_json(
         json_path,
@@ -56,7 +57,7 @@ def main(argv: list[str] | None = None) -> int:
             f"Blockers: {bundle.decision.blocking_count} | "
             f"Unverified fixes: {bundle.decision.unverified_fix_count}\n"
             f"Report: {md_path}",
-            title="Release readiness",
+            title="Agent-GNG",
         )
     )
 
@@ -76,7 +77,7 @@ def main(argv: list[str] | None = None) -> int:
 
 def _parse(argv: list[str] | None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Smart TV release readiness & regression summarizer (Jira + Git + CrewAI).",
+        description="Agent-GNG — Smart TV Go/No-Go release readiness (Jira + Git + CrewAI).",
     )
     parser.add_argument("--fix-version", help="Jira fixVersion name (e.g. 2026.12.1)")
     parser.add_argument(

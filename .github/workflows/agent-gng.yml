@@ -1,20 +1,20 @@
-name: release-readiness
+name: Agent-GNG
 
 on:
   push:
     paths:
-      - "release_readiness/**"
-      - ".github/workflows/release-readiness.yml"
+      - "Agent-GNG/**"
+      - ".github/workflows/agent-gng.yml"
   pull_request:
     paths:
-      - "release_readiness/**"
+      - "Agent-GNG/**"
 
 jobs:
   test:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: release_readiness
+        working-directory: Agent-GNG
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

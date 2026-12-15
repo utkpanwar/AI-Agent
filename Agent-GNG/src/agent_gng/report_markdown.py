@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from collections import defaultdict
 
-from release_readiness.classify import area_sort_key, platform_sort_key
-from release_readiness.models import GoNoGoDecision, ReleaseEvidence, Verdict
+from agent_gng.classify import area_sort_key, platform_sort_key
+from agent_gng.models import GoNoGoDecision, ReleaseEvidence, Verdict
 
 
 def render_executive_markdown(evidence: ReleaseEvidence, decision: GoNoGoDecision) -> str:

@@ -2,11 +2,11 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 
-from release_readiness.classify import is_blocking_severity
-from release_readiness.config import Settings
-from release_readiness.github_client import GitHubCommitClient
-from release_readiness.jira_client import JiraClient
-from release_readiness.models import CommitMatch, JiraIssue, ReleaseEvidence, UnverifiedFix
+from agent_gng.classify import is_blocking_severity
+from agent_gng.config import Settings
+from agent_gng.github_client import GitHubCommitClient
+from agent_gng.jira_client import JiraClient
+from agent_gng.models import CommitMatch, JiraIssue, ReleaseEvidence, UnverifiedFix
 
 
 def build_evidence(

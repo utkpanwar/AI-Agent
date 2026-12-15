@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import re
 
-from release_readiness.config import FUNCTIONAL_AREAS, PLATFORM_LABELS
+from agent_gng.config import FUNCTIONAL_AREAS, PLATFORM_LABELS
 
 _PLATFORM_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("Android TV", re.compile(r"android\s*tv|androidtv|atv", re.I)),

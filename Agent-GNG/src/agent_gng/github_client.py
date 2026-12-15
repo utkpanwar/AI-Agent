@@ -5,9 +5,9 @@ from datetime import datetime, timedelta, timezone
 from github import Auth, Github
 from github.GithubException import GithubException
 
-from release_readiness.classify import extract_issue_keys
-from release_readiness.config import Settings
-from release_readiness.models import CommitMatch
+from agent_gng.classify import extract_issue_keys
+from agent_gng.config import Settings
+from agent_gng.models import CommitMatch
 
 
 class GitHubCommitClient:

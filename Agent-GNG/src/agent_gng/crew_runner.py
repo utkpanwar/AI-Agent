@@ -4,8 +4,8 @@ import json
 import os
 from typing import Literal
 
-from release_readiness.config import Settings
-from release_readiness.models import GoNoGoDecision, ReleaseEvidence
+from agent_gng.config import Settings
+from agent_gng.models import GoNoGoDecision, ReleaseEvidence
 
 
 def enrich_with_crewai(

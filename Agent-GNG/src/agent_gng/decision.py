@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from release_readiness.models import GoNoGoDecision, ReleaseEvidence, Verdict
+from agent_gng.models import GoNoGoDecision, ReleaseEvidence, Verdict
 
 
 def compute_go_no_go(evidence: ReleaseEvidence) -> GoNoGoDecision:
