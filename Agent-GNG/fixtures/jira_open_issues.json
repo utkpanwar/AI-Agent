@@ -1,0 +1,67 @@
+[
+  {
+    "key": "STV-4821",
+    "summary": "Android TV: Live playback stalls after 45 minutes on Netflix row",
+    "status": "In QA",
+    "priority": "High",
+    "severity": "P1",
+    "platform": "Android TV",
+    "functional_area": "Live Playback",
+    "fix_versions": ["2026.12.1"],
+    "labels": ["androidtv", "regression"],
+    "qa_status": null,
+    "url": "https://example.atlassian.net/browse/STV-4821"
+  },
+  {
+    "key": "STV-4799",
+    "summary": "Tizen .wgt: EPG grid blank after timezone change",
+    "status": "Open",
+    "priority": "Medium",
+    "severity": "P2",
+    "platform": "Tizen",
+    "functional_area": "EPG",
+    "fix_versions": ["2026.12.1"],
+    "labels": ["tizen", "epg"],
+    "qa_status": null,
+    "url": "https://example.atlassian.net/browse/STV-4799"
+  },
+  {
+    "key": "STV-4755",
+    "summary": "webOS: OTP login loop when resuming from screensaver",
+    "status": "In Progress",
+    "priority": "Highest",
+    "severity": "Blocker",
+    "platform": "webOS",
+    "functional_area": "Login/OTP",
+    "fix_versions": ["2026.12.1"],
+    "labels": ["webos", "auth"],
+    "qa_status": null,
+    "url": "https://example.atlassian.net/browse/STV-4755"
+  },
+  {
+    "key": "STV-4702",
+    "summary": "Concurrency kick incorrectly logs out secondary profile on ATV",
+    "status": "Ready for QA",
+    "priority": "High",
+    "severity": "P1",
+    "platform": "Android TV",
+    "functional_area": "Concurrency",
+    "fix_versions": ["2026.12.1"],
+    "labels": ["androidtv"],
+    "qa_status": null,
+    "url": "https://example.atlassian.net/browse/STV-4702"
+  },
+  {
+    "key": "STV-4688",
+    "summary": "Shared: Analytics beacon duplicated on channel change",
+    "status": "Open",
+    "priority": "Low",
+    "severity": "P3",
+    "platform": "Shared",
+    "functional_area": "Other",
+    "fix_versions": ["2026.12.1"],
+    "labels": [],
+    "qa_status": null,
+    "url": "https://example.atlassian.net/browse/STV-4688"
+  }
+]
